@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clipping Studio</title>
+<meta name="description" content="A personal Windows program that turns long livestreams into YouTube Shorts.">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip" aria-hidden="true">
+  <svg width="260" height="208">
+    <defs>
+      <pattern id="film" width="268" height="208" patternUnits="userSpaceOnUse">
+        <rect x="0" y="40" width="256" height="128" rx="6" fill="var(--frame)"/>
+        <g fill="var(--hole)">
+          <rect x="4" y="12" width="22" height="15" rx="4"/><rect x="48.7" y="12" width="22" height="15" rx="4"/>
+          <rect x="93.3" y="12" width="22" height="15" rx="4"/><rect x="138" y="12" width="22" height="15" rx="4"/>
+          <rect x="182.7" y="12" width="22" height="15" rx="4"/><rect x="227.3" y="12" width="22" height="15" rx="4"/>
+          <rect x="4" y="181" width="22" height="15" rx="4"/><rect x="48.7" y="181" width="22" height="15" rx="4"/>
+          <rect x="93.3" y="181" width="22" height="15" rx="4"/><rect x="138" y="181" width="22" height="15" rx="4"/>
+          <rect x="182.7" y="181" width="22" height="15" rx="4"/><rect x="227.3" y="181" width="22" height="15" rx="4"/>
+        </g>
+      </pattern>
+    </defs>
+    <rect x="-536" y="0" width="5000" height="208" fill="url(#film)"/>
+    <path d="M108 74 L108 134 L160 104 Z" fill="#17141c"/>
+    <path d="M118 29 C190 17 246 48 247 102 C248 158 196 186 126 185 C56 184 8 154 9 101 C10 52 62 24 148 30" fill="none" stroke="#ffd23f" stroke-width="9" stroke-linecap="round"/>
+  </svg>
+</div>
+<main>
+  <h1>Clipping Studio</h1>
+  <p class="lead">A personal Windows program that turns long livestreams into short vertical videos. One person runs it, on their own computer, for their own YouTube channel.</p>
+
+  <h2>What it does</h2>
+  <p>It goes through the recording of a public livestream, finds the moments worth watching again and edits each one into a Short. The owner watches every Short and decides which ones to keep.</p>
+  <p>Nothing goes on YouTube until the owner presses the button for that one Short and confirms.</p>
+
+  <h2>Why it asks for access to YouTube</h2>
+  <p>To put a Short on the channel, the program needs two permissions from the channel’s owner:</p>
+  <dl>
+    <dt>Manage your YouTube videos</dt>
+    <dd>Sends a Short the owner chose, with its title, description and tags.</dd>
+    <dt>View your YouTube account</dt>
+    <dd>Reads the channel’s name, so the owner sees which channel is connected, and checks that YouTube received the Short.</dd>
+  </dl>
+  <p>The <a href="privacy.html">privacy policy</a> says what is kept, where, and how to remove it.</p>
+
+  <h2>Can I use it?</h2>
+  <p>No, it is not offered for download. This page is here so that anyone who sees the name on a Google sign-in screen can find out what it is.</p>
+</main>
+<footer>
+  <a href="privacy.html">Privacy policy</a>
+  <a href="https://github.com/iulian880/clipping-studio-site/issues">Ask a question</a>
+</footer>
+</body>
+</html>
